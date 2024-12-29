@@ -1,2 +1,2 @@
-- Landranger range
-- Explorer range
+- [Landranger range](/geotheory/os/wiki/Landranger-range)
+- [Explorer range](/geotheory/os/wiki/Explorer-range)
