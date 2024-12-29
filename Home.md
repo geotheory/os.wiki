@@ -1,2 +1,3 @@
 - [Landranger range](/geotheory/os/wiki/Landranger-range)
 - [Explorer range](/geotheory/os/wiki/Explorer-range)
+- [Landeskarte der Schweiz range](/geotheory/os/wiki/Landeskarte-range)
